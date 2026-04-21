@@ -1,0 +1,39 @@
+name: layout2
+description: "A new Flutter project."
+
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/images/submarine.jpg
+    - assets/images/monkasel1.jpg
+    - assets/images/monkasel2.jpg
+    - assets/images/monkasel3.jpg
+    - assets/images/klenteng.jpg
+    - assets/images/sampoerna.jpg
+    - assets/images/sby.jpg
+    - assets/images/pahlawan.jpg
+    - assets/images/mangrove.jpg
+    - assets/images/kenjeran.jpg
+    - assets/images/kotalama.jpg
+    - assets/images/kalimas.jpg
